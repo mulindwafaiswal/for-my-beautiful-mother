@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Birthday, Mummy ❤️</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:"Segoe UI", sans-serif;
+    background:#FFFDF8;
+    color:#333;
+    line-height:1.6;
+    overflow-x:hidden;
+}
+
+/* HERO WITH BACKGROUND IMAGE */
+.hero{
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+
+    background:
+        linear-gradient(
+            rgba(255,253,248,0.15),
+            rgba(255,253,248,0.30)
+        ),
+        url("mum1.jpeg");
+
+    background-size:cover;
+    background-position:top center;
+    background-repeat:no-repeat;
+}
+
+/* TEXT */
+.hero h1{
+    font-size:clamp(2rem, 5vw, 2.8rem);
+    color:#b58b22;
+    margin-bottom:10px;
+}
+
+.hero p{
+    font-size:1.1rem;
+    color:#555;
+    margin-bottom:10px;
+}
+
+/* BUTTON */
+.btn{
+    margin-top:25px;
+    padding:14px 26px;
+    border:none;
+    border-radius:40px;
+    background:#d4af37;
+    color:white;
+    font-size:1rem;
+    cursor:pointer;
+    box-shadow:0 8px 20px rgba(0,0,0,0.15);
+    transition:0.2s ease;
+}
+
+.btn:active{
+    transform:scale(0.97);
+}
+
+/* SECTIONS */
+.section{
+    padding:70px 20px;
+}
+
+.card{
+    max-width:700px;
+    margin:auto;
+    background:white;
+    padding:25px;
+    border-radius:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.08);
+    line-height:1.9;
+}
+
+/* prevents ugly overflow on mobile */
+.card p{
+    word-wrap:break-word;
+}
+
+.title{
+    text-align:center;
+    margin-bottom:25px;
+    color:#b58b22;
+}
+
+/* PRAYER */
+.prayer{
+    text-align:center;
+}
+
+/* FINAL */
+.final{
+    text-align:center;
+}
+
+/* MUSIC BUTTON */
+.music-btn{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    width:60px;
+    height:60px;
+    border-radius:50%;
+    border:none;
+    background:#d4af37;
+    color:white;
+    font-size:22px;
+    cursor:pointer;
+    box-shadow:0 10px 20px rgba(0,0,0,0.2);
+    z-index:1000;
+}
+
+/* CONFETTI */
+.confetti{
+    position:fixed;
+    top:-10px;
+    width:10px;
+    height:10px;
+    animation:fall linear forwards;
+    pointer-events:none;
+}
+
+@keyframes fall{
+    to{
+        transform:translateY(110vh) rotate(720deg);
+    }
+}
+
+/* FADE */
+.fade{
+    opacity:0;
+    transform:translateY(25px);
+    transition:1s ease;
+}
+
+.show{
+    opacity:1;
+    transform:translateY(0);
+}
+
+/* MOBILE TWEAKS */
+@media (max-width:480px){
+    .hero{
+        padding:15px;
+    }
+
+    .card{
+        padding:20px;
+    }
+
+    .section{
+        padding:60px 15px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- AUDIO -->
+<audio id="music" loop>
+    <source src="birthday.mp3" type="audio/mpeg">
+</audio>
+
+<button class="music-btn" onclick="toggleMusic()">🎵</button>
+
+<!-- HERO -->
+<section class="hero">
+
+    <h1>Happy Birthday,<br>Mummy ❤️</h1>
+    <p>A tribute from your son.</p>
+
+    <button class="btn"
+    onclick="document.getElementById('letter').scrollIntoView()">
+        Begin Reading
+    </button>
+
+</section>
+
+<!-- LETTER -->
+<section class="section fade" id="letter">
+
+    <h2 class="title">To The Woman Who Made Me</h2>
+
+    <div class="card">
+
+        <p>
+            It’s funny how we often associate birthdays with simply growing a year older.
+            To me, birthdays are so much more than that. They are a reminder of how far we have come,
+        proof that difficult times do pass, evidence that we are stronger than we sometimes believe,
+        and a testament to the fact that Allah never burdens a soul beyond what it can bear.
+        </p>
+
+        <br>
+
+        <p>
+            As you celebrate this new chapter of your life, Mummy, I want you to know just how much
+        you mean to me. You are more than a mother—you are my role model, my safe place,
+        and my favorite person.
+        </p>
+
+        <br>
+
+        <p>
+            I admire the grace and calmness with which you navigate life's challenges.
+        Your optimism, your unwavering belief that better days are always ahead,
+        and the endless love and care you pour into our lives never go unnoticed.
+        </p>
+
+        <br>
+
+        <p>
+            You have taught me lessons that no classroom ever could,
+        and your strength continues to inspire me every day.
+        </p>
+
+        <br>
+
+        <p>
+            Happy Birthday, Mummy.
+        </p>
+
+        <br>
+
+        <strong>
+            Your lovely son,<br>
+            Eng. Faiswal ✍️
+        </strong>
+
+    </div>
+
+</section>
+
+<!-- PRAYER -->
+<section class="section fade">
+
+    <h2 class="title">A Prayer For You 🤲</h2>
+
+    <div class="card prayer">
+
+        May Allah grant you peace, health, and happiness.<br><br>
+        May He reward every sacrifice you made for us.<br><br>
+        May He bless you with many more beautiful years.<br><br>
+
+        <strong>Ameen.</strong>
+
+    </div>
+
+</section>
+
+<!-- FINAL -->
+<section class="section final fade">
+
+    <h2 class="title">One Last Thing ❤️</h2>
+
+    <p>
+        Today I don’t just celebrate your age.<br><br>
+        I celebrate the woman who helped me grow. I celebrate your existence in my life.<br><br>
+        Thank you for every battle you fought silently.<br>
+        Thank you for every prayer I never heard.<br>
+        Thank you for every sacrifice I never saw.<br>
+        We are so lucky to have you🫂
+    </p>
+
+    <br>
+
+    <button class="btn" onclick="celebrate()">
+        🎂 Celebrate
+    </button>
+
+</section>
+
+<script>
+
+/* MUSIC */
+function toggleMusic(){
+    const music=document.getElementById("music");
+    music.paused ? music.play() : music.pause();
+}
+
+/* SCROLL FADE */
+const observer=new IntersectionObserver(entries=>{
+    entries.forEach(e=>{
+        if(e.isIntersecting){
+            e.target.classList.add("show");
+        }
+    });
+});
+
+document.querySelectorAll(".fade").forEach(el=>{
+    observer.observe(el);
+});
+
+/* CONFETTI */
+function celebrate(){
+    for(let i=0;i<150;i++){
+        let c=document.createElement("div");
+        c.classList.add("confetti");
+        c.style.left=Math.random()*100+"vw";
+        c.style.background=`hsl(${Math.random()*360},100%,70%)`;
+        c.style.animationDuration=(Math.random()*3+2)+"s";
+        document.body.appendChild(c);
+
+        setTimeout(()=>c.remove(),5000);
+    }
+}
+
+</script>
+
+</body>
+</html>
